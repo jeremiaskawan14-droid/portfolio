@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: jeremias-constancio
+    runtime: static
+    buildCommand: echo "static site"
+    staticPublishPath: .

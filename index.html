@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeremias Constancio — Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090f;--card:#10141f;--line:#1e2536;--txt:#eef1f8;--mut:#9aa4bb;--blue:#4f7cff;--red:#ff3b4e;--gold:#f5c542}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65;overflow-x:hidden}
+.glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(600px 400px at 15% 0%,rgba(79,124,255,.16),transparent 60%),radial-gradient(700px 500px at 90% 30%,rgba(255,59,78,.12),transparent 60%)}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:'Space Grotesk';font-weight:700;letter-spacing:2px}
+.logo span{color:var(--red)}
+nav a{color:var(--mut);text-decoration:none;margin-left:20px;font-size:.95rem}
+nav a:hover{color:#fff}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:56px 0 64px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}}
+.badge{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:5px 14px;font-size:.85rem;color:#7ee2a0;margin-bottom:18px}
+h1{font-family:'Space Grotesk';font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.08}
+h1 .grad{background:linear-gradient(90deg,var(--blue),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:1.12rem;margin:18px 0 26px}
+.btn{display:inline-block;padding:12px 26px;border-radius:12px;text-decoration:none;font-weight:600;margin:4px 8px 4px 0;transition:.2s}
+.btn-p{background:linear-gradient(90deg,var(--blue),#7a5cff);color:#fff}
+.btn-p:hover{transform:translateY(-2px)}
+.btn-o{border:1px solid var(--line);color:var(--txt);background:var(--card)}
+.hero img{width:100%;max-width:340px;border-radius:24px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.55);justify-self:center}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:8px 0 20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.stat b{font-family:'Space Grotesk';font-size:1.7rem;display:block}
+.stat span{color:var(--mut);font-size:.88rem}
+section{padding:44px 0}
+h2{font-family:'Space Grotesk';font-size:1.8rem;margin-bottom:8px}
+.kicker{color:var(--red);letter-spacing:3px;font-size:.8rem;font-weight:700;text-transform:uppercase}
+.lead{color:var(--mut);max-width:720px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#121726,#0d111c);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#33415f}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.96rem}
+.card img{width:100%;border-radius:12px;margin-bottom:16px;border:1px solid var(--line)}
+.tag{display:inline-block;background:#1a2133;color:#c3cbdf;border-radius:12px;padding:3px 12px;font-size:.8rem;margin:8px 4px 0 0}
+.live{color:#7ee2a0;font-size:.82rem;font-weight:700}
+.dev{color:var(--gold);font-size:.82rem;font-weight:700}
+.card a{color:#8ab4ff;text-decoration:none;font-weight:600}
+.timeline{border-left:2px solid var(--line);padding-left:24px}
+.timeline div{margin-bottom:24px;position:relative}
+.timeline div::before{content:'';position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.timeline b{font-size:1.05rem}
+.timeline span{color:var(--mut);font-size:.9rem;display:block}
+.timeline p{color:var(--mut)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{border:1px solid var(--line);background:var(--card);padding:9px 18px;border-radius:22px;font-size:.95rem}
+.cta{text-align:center;background:linear-gradient(135deg,rgba(79,124,255,.15),rgba(255,59,78,.15));border:1px solid var(--line);border-radius:24px;padding:48px 24px;margin:30px 0 60px}
+footer{text-align:center;color:var(--mut);padding:28px 0 44px;font-size:.92rem}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+<nav>
+  <div class="logo">JEREMIAS<span>.</span>DEV</div>
+  <div><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></div>
+</nav>
+
+<header class="hero">
+  <div>
+    <span class="badge">● Aberto a oportunidades remotas</span>
+    <h1>Jeremias Constancio<br><span class="grad">Tecnologia, IA &amp; Suporte</span></h1>
+    <p class="sub">Auxiliar administrativo e assistência técnica na Gazin. Construo agentes de IA, automações e robôs em Python — do ARES, meu assistente para PC, a um robô de validação publicado na nuvem.</p>
+    <a class="btn btn-p" href="#projetos">Ver projetos</a>
+    <a class="btn btn-o" href="https://www.linkedin.com/in/jeremias-constancio-235581384/">LinkedIn</a>
+    <a class="btn btn-o" href="https://github.com/jeremiaskawan14-droid">GitHub</a>
+  </div>
+  <img src="foto.jpg" alt="Jeremias Constancio">
+</header>
+
+<div class="stats">
+  <div class="stat"><b>4</b><span>projetos construídos</span></div>
+  <div class="stat"><b>440 mil</b><span>velas de mercado analisadas</span></div>
+  <div class="stat"><b>10</b><span>cursos e certificações</span></div>
+  <div class="stat"><b>24/7</b><span>projeto publicado no Render</span></div>
+</div>
+
+<section id="projetos">
+  <p class="kicker">Projetos</p>
+  <h2>O que eu construí</h2>
+  <p class="lead">Projetos reais, feitos para resolver problemas reais — não exercícios de tutorial.</p>
+  <div class="grid">
+    <div class="card">
+      <img src="ares.jpg" alt="Interface do ARES">
+      <span class="dev">● EM DESENVOLVIMENTO</span>
+      <h3>🧠 ARES — Agente de IA para PC</h3>
+      <p>Assistente de IA versão Mark V com interface HUD própria: núcleo neural animado, comandos por voz e texto, upload de arquivos, métricas de sistema em tempo real (CPU, RAM, GPU) e histórico de atividades. Executa comandos e abre aplicativos a partir de instruções.</p>
+      <span class="tag">IA</span><span class="tag">Agentes</span><span class="tag">Automação</span><span class="tag">Interface HUD</span>
+    </div>
+    <div class="card">
+      <span class="live">● NO AR</span>
+      <h3>🤖 Robô de Validação — EUR/USD</h3>
+      <p>Robô em Python que valida estratégias em 440 mil velas reais de 1 minuto do EUR/USD (2025), com backtest em treino e teste fora da amostra. Publicado no Render com painel de resultados e deploy contínuo via GitHub.</p>
+      <span class="tag">Python</span><span class="tag">Backtest</span><span class="tag">Render</span><span class="tag">GitHub</span>
+      <p style="margin-top:14px"><a href="https://robo-validacao-eurusd.onrender.com">Ver projeto →</a> · <a href="https://github.com/jeremiaskawan14-droid/robo-validacao-eurusd">Código →</a></p>
+    </div>
+    <div class="card">
+      <h3>📱 Monitor de SMS 4G → Telegram</h3>
+      <p>Script que monitora a caixa de entrada SMS de um modem 4G e encaminha mensagens novas para o Telegram, com deduplicação e reconexão automática. Versões para PC e celular (Termux).</p>
+      <span class="tag">Python</span><span class="tag">Automação</span><span class="tag">Telegram</span>
+    </div>
+    <div class="card">
+      <h3>🎬 Edição de vídeo para redes sociais</h3>
+      <p>Edição vertical 1080×1920 de highlights e cinemáticas, com tipografia cinematográfica e trilha sincronizada, publicada no TikTok e Instagram com calendário de postagens.</p>
+      <span class="tag">FFmpeg</span><span class="tag">Edição</span><span class="tag">Social media</span>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <p class="kicker">Trajetória</p>
+  <h2>Experiência</h2>
+  <div class="timeline">
+    <div>
+      <b>Auxiliar Administrativo — Gazin</b>
+      <span>Abr. 2026 — atual · Rolim de Moura, RO</span>
+      <p>Assistência técnica e rotinas administrativas: atendimento ao cliente, abertura e acompanhamento de ordens de serviço, organização de documentos e processos, suporte a sistemas e ferramentas digitais.</p>
+    </div>
+  </div>
+</section>
+
+<section id="formacao">
+  <p class="kicker">Formação</p>
+  <h2>Estudos e certificações</h2>
+  <div class="timeline">
+    <div><b>Alura / Google — Imersão Dev Agentes de IA</b><span>2025</span></div>
+    <div><b>Alura — Imersão IA, 4ª edição</b><span>2025</span></div>
+    <div><b>Alura / Google Gemini — Imersão Dev, 10ª edição</b><span>2026</span></div>
+    <div><b>Rocketseat — Discover</b><span>2025</span></div>
+    <div><b>Cisco Networking Academy — Fundamentos de Hardware</b><span>2025</span></div>
+    <div><b>ENAP — IA para simplificar o dia a dia</b><span>2025</span></div>
+    <div><b>Fundação Bradesco — IA e o novo contexto da cultura digital</b><span>2025</span></div>
+    <div><b>Estácio — Bacharelado em Engenharia de Software</b><span>Em andamento · previsão 2029/2030</span></div>
+    <div><b>SENAI — Técnico em Eletrotécnica</b><span>Conclusão em 2026</span></div>
+    <div><b>Ensino Médio — CTPM-VIII</b><span>Concluído em 2025</span></div>
+    <div><b>SENAI — Operador de Computador</b><span>2024</span></div>
+    <div><b>SENAI — Assistente Administrativo</b><span>2023</span></div>
+  </div>
+</section>
+
+<section>
+  <p class="kicker">Competências</p>
+  <h2>O que eu sei fazer</h2>
+  <div class="skills">
+    <span>Suporte técnico</span><span>Atendimento ao cliente</span><span>Suporte administrativo</span>
+    <span>Python</span><span>IA generativa</span><span>Agentes de IA</span><span>Automação de processos</span>
+    <span>Microsoft Office</span><span>Google Workspace</span><span>Git &amp; GitHub</span><span>Deploy no Render</span>
+    <span>Edição de vídeo</span><span>Organização e planejamento</span><span>Eletrotécnica</span><span>Manutenção elétrica</span>
+  </div>
+</section>
+
+<div class="cta" id="contato">
+  <h2>Vamos conversar?</h2>
+  <p class="lead" style="margin:10px auto 22px">Busco oportunidades remotas em suporte, atendimento e tecnologia — onde eu possa unir organização administrativa com automação e IA.</p>
+  <a class="btn btn-p" href="https://www.linkedin.com/in/jeremias-constancio-235581384/">Chamar no LinkedIn</a>
+  <a class="btn btn-o" href="https://github.com/jeremiaskawan14-droid">Ver GitHub</a>
+</div>
+
+<footer>“Esforça-te e tem bom ânimo” — Js 1:9<br>Jeremias Constancio · Rolim de Moura — RO</footer>
+</div>
+</body>
+</html>
